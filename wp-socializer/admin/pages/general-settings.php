@@ -100,7 +100,7 @@ class WPSR_Admin_Settings{
         ));
         $form->end();
 
-        $form->label( __( 'Twitter username', 'wp-socializer' ) );
+        $form->label( __( 'X username', 'wp-socializer' ) );
         $form->field( 'text', array(
             'name' => 'twitter_username',
             'value' => $values[ 'twitter_username' ],

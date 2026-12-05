@@ -128,7 +128,7 @@ class WPSR_Post_Settings{
         <p><a href="https://www.aakashweb.com/wordpress-plugins/wp-socializer/?utm_source=admin&utm_medium=post_settings&utm_campaign=wpsr-pro" target="_blank" class="button button-primary">Upgrade to WP Socializer - PRO</a></p>
         </div>';
 
-        $form->label( __( 'Twitter tweet text', 'wp-socializer' ) );
+        $form->label( __( 'X post text', 'wp-socializer' ) );
         $form->field( 'textarea', array(
             'value' => '{title} - {url} {twitter-username}',
             'class' => 'widefat',

@@ -563,14 +563,14 @@ class WPSR_Lists{
             ),
             
             'twitter' => array(
-                'name' => 'Twitter',
-                'title' => __('Tweet this !', 'wpsr') . '',
-                'icon' => array('fa6' => 'fab fa-twitter'),
-                'link' => 'https://twitter.com/intent/tweet?text={title}%20-%20{url}%20{twitter-username}',
-                'link_tsb' => 'https://twitter.com/intent/tweet?text={excerpt}%20-%20{url}%20{twitter-username}',
+                'name' => 'X',
+                'title' => __('Post this on ', 'wpsr') . 'X',
+                'icon' => array('fa6' => 'fab fa-x-twitter'),
+                'link' => 'https://x.com/intent/post?text={title}%20-%20{url}%20{twitter-username}',
+                'link_tsb' => 'https://x.com/intent/post?text={excerpt}%20-%20{url}%20{twitter-username}',
                 'options' => array(),
                 'features' => array( 'for_share', 'for_profile', 'for_tsb' ),
-                'colors' => array( '#1da1f2' ),
+                'colors' => array( '#000' ),
             ),
             
             'viber' => array(
@@ -640,8 +640,8 @@ class WPSR_Lists{
                 'name' => 'X',
                 'title' => __('Share this on ', 'wpsr') . 'X',
                 'icon' => array('fa6' => 'fab fa-x-twitter'),
-                'link' => 'https://twitter.com/intent/tweet?text={title}%20-%20{url}%20{twitter-username}',
-                'link_tsb' => 'https://twitter.com/intent/tweet?text={excerpt}%20-%20{url}%20{twitter-username}',
+                'link' => 'https://x.com/intent/post?text={title}%20-%20{url}%20{twitter-username}',
+                'link_tsb' => 'https://x.com/intent/post?text={excerpt}%20-%20{url}%20{twitter-username}',
                 'options' => array(),
                 'features' => array( 'for_share', 'for_profile', 'for_tsb' ),
                 'colors' => array( '#000' ),

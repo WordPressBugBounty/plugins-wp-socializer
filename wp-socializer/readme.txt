@@ -3,11 +3,11 @@ Contributors: vaakash
 Donate link: https://www.paypal.me/vaakash/6
 Tags: social media, share, social sharing, share buttons, social share
 Requires at least: 5.0
-Tested up to: 7.1.1
-Stable tag: 8.0
+Tested up to: 7.2
+Stable tag: 8.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
-Requires PHP: 5.3
+Requires PHP: 7.0
 
 Simple & easy plugin to add social media sharing icons, buttons like Facebook, Twitter, WhatsApp, Instagram & more
 
@@ -218,6 +218,11 @@ Please refer [this page](https://www.aakashweb.com/docs/wp-socializer/) for the 
 
 
 ## Changelog
+
+### 8.1
+* Fix: Migrated references of twitter.com to x.com
+* Fix: Updated PHP compatibility.
+* Fix: Support for WordPress 7.2
 
 ### 8.0
 * Fix: Removed legacy and discontinued share services: Digg, Mix, Renren, Delicious, and Skype.

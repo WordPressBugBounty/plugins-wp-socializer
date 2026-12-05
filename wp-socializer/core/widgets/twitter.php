@@ -64,7 +64,7 @@ class WPSR_Twitter_Widget extends WP_Widget {
 
         WPSR_Widgets::before_widget( $args, $instance );
 
-        echo '<a class="twitter-timeline" data-height="' . esc_attr( $instance[ 'twitter_widget_height' ] ) . '" data-theme="' . esc_attr( $instance[ 'twitter_widget_theme' ] ) . '" href="' . esc_attr( $instance[ 'twitter_widget_url' ] ) . '">Twitter</a>';
+        echo '<a class="twitter-timeline" data-height="' . esc_attr( $instance[ 'twitter_widget_height' ] ) . '" data-theme="' . esc_attr( $instance[ 'twitter_widget_theme' ] ) . '" href="' . esc_attr( $instance[ 'twitter_widget_url' ] ) . '">X</a>';
         
         WPSR_Includes::add_active_includes( array( 'twitter_js' ) );
 
@@ -80,7 +80,7 @@ class WPSR_Twitter_Widget extends WP_Widget {
         echo '<div class="wpsr_widget_wrap">';
 
         $fields->text( 'title', 'Title' );
-        $fields->text( 'twitter_widget_url', 'Enter a twitter URL', array( 'placeholder' => 'Ex: https://x.com/aakashweb' ) );
+        $fields->text( 'twitter_widget_url', 'Enter an X URL', array( 'placeholder' => 'Ex: https://x.com/aakashweb' ) );
 
         echo '<h5>Examples:</h5>';
         echo '<ul>';

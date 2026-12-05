@@ -178,7 +178,7 @@ class WPSR_Admin_Shortcodes{
         echo '<pre>[wpsr_follow_icons parameter1="value" parameter2="value" ...]</pre>';
 
         echo '<h3>' . esc_html__( 'Example', 'wp-socializer' ) . '</h3>';
-        echo '<pre>[wpsr_follow_icons facebook="https://facebook.com/aakashweb" twitter="https://twitter.com/aakashweb" instagram="https://instagram.com/aakashweb" bg_color="green" shape="circle"]</pre>';
+        echo '<pre>[wpsr_follow_icons facebook="https://facebook.com/aakashweb" twitter="https://x.com/aakashweb" instagram="https://instagram.com/aakashweb" bg_color="green" shape="circle"]</pre>';
 
         echo '<h3>' . esc_html__( 'Parameter reference', 'wp-socializer' ) . '</h3>';
         $options = WPSR_Options::follow_icons();
@@ -260,7 +260,7 @@ class WPSR_Admin_Shortcodes{
         echo '<pre>[wpsr_share_link for="twitter"]Tweet about this page[/wpsr_share_link]</pre>';
 
         echo '<h3>' . esc_html__( 'Output', 'wp-socializer' ) . '</h3>';
-        echo '<pre><a href="https://twitter.com/intent/tweet?text=Post+by+author%20-%20http://example.com/post-by-author/%20@vaakash" target="_blank" rel="nofollow">Tweet about this page</a></pre>';
+        echo '<pre><a href="https://x.com/intent/post?text=Post+by+author%20-%20http://example.com/post-by-author/%20@vaakash" target="_blank" rel="nofollow">Post about this page</a></pre>';
 
         echo '<h3>' . esc_html__( 'Parameter reference', 'wp-socializer' ) . '</h3>';
 
